@@ -1,7 +1,7 @@
 Welcome to the corkboard wiki!
 
 # API Docs
-### Title
+## Title
 Get Items
 ### URL
 /api/items
@@ -39,7 +39,7 @@ Image Storage needs to be eventually figured out
  
 
  
-### Title
+## Title
 GetItem
 ### URL
 /api/items/:id
@@ -69,7 +69,7 @@ Code: 200
 ### Notes
 Is there a case where we will need to be able to query by item name, or will it always be by seller or item id? I think it’s best to stick with id’s
 
-### Title
+## Title
 DeleteItem
 ### URL
 /api/items/delete/:id
@@ -89,7 +89,7 @@ Code: 404 Not Found
 Best practices for deleting:
 Should we immediately remove the information from the DB? What sort of problems could arise after a transaction that we would want to have the entry info in order to resolve?
  
-### Title
+## Title
 EditItem
 ### URL
 /api/items/edit/:id
@@ -117,7 +117,7 @@ Code: 404 Not Found
 ### Notes
 One or more items need to be passed for database call to be needed. 
  
-### Title
+## Title
 NewItem
 ### URL
 /api/items/new
@@ -147,7 +147,7 @@ Code: 400 bad request
 ### Notes
  
 
-### Title
+## Title
 RegisterUser
 ### URL
 /api/users/register
@@ -176,7 +176,7 @@ none
  
  
  
-### Title
+## Title
 GetUser
 ### URL
 api/users/:id
@@ -201,7 +201,7 @@ Notes
 Should we include a user directory?
  
  
-### Title
+## Title
 UpdateUser
 ### URL
 api/users/edit/:id
