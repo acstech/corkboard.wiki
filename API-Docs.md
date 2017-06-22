@@ -1,8 +1,7 @@
 Welcome to the corkboard wiki!
 
 # API Docs
-## Title
-Get Items
+## Get Items
 ### URL
 /api/items
 ### METHOD
@@ -39,8 +38,7 @@ Image Storage needs to be eventually figured out
  
 
  
-## Title
-GetItem
+## Get Item
 ### URL
 /api/items/:id
 ### METHOD
@@ -69,8 +67,7 @@ Code: 200
 ### Notes
 Is there a case where we will need to be able to query by item name, or will it always be by seller or item id? I think it’s best to stick with id’s
 
-## Title
-DeleteItem
+## Delete Item
 ### URL
 /api/items/delete/:id
 ### METHOD
@@ -89,8 +86,7 @@ Code: 404 Not Found
 Best practices for deleting:
 Should we immediately remove the information from the DB? What sort of problems could arise after a transaction that we would want to have the entry info in order to resolve?
  
-## Title
-EditItem
+## Edit Item
 ### URL
 /api/items/edit/:id
 ### METHOD
@@ -117,8 +113,7 @@ Code: 404 Not Found
 ### Notes
 One or more items need to be passed for database call to be needed. 
  
-## Title
-NewItem
+## New Item
 ### URL
 /api/items/new
 ### METHOD
