@@ -27,6 +27,7 @@ Code: 200 OK
 - }
 ### Error Response
 Code: 204 NO CONTENT
+
 Code: 401 UNAUTHORIZED 
 ### Notes
  
@@ -54,8 +55,11 @@ Code: 200 OK
 -   {...}, {...}
 ### Error Response
 Code: 204 NO CONTENT
+
 Code: 401 UNAUTHORIZED
+
 Code: 404 NOT FOUND
+
 Code: 422 BAD ENTRY
 ### Notes
  
