@@ -26,8 +26,7 @@ Code: 200 OK
 -   {...}, {...}
 - }
 ### Error Response
-Code: 204 NO CONTENT 
-
+Code: 204 NO CONTENT
 Code: 401 UNAUTHORIZED 
 ### Notes
  
