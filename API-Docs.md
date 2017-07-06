@@ -26,7 +26,8 @@ Code: 200 OK
 -   {...}, {...}
 - }
 ### Error Response
-Code: 401 UNAUTHORIZED Code: 404 NOT FOUND Code: 422 BAD ENTRY
+Code: 204 NO CONTENT 
+Code: 401 UNAUTHORIZED 
 ### Notes
  
 ## Get Item By Id
@@ -52,6 +53,7 @@ Code: 200 OK
 -    sale_status: [string] },
 -   {...}, {...}
 ### Error Response
+Code: 204 NO CONTENT
 Code: 401 UNAUTHORIZED
 Code: 404 NOT FOUND
 Code: 422 BAD ENTRY
@@ -81,6 +83,7 @@ Code: 200 OK
 }
  
 ### Error Response
+Code: 204 NO CONTENT
 Code: 401 UNAUTHORIZED
 Code: 404: NOT FOUND
 ### Notes
