@@ -31,20 +31,44 @@ Code: 404 NOT FOUND
 Code: 422 BAD ENTRY
 ### Notes
  
-Determining which items are rendered at the top of the page should be done in the front end or at the back end?
- 
-Image Storage needs to be eventually figured out
- 
-
- 
-## Get Item
+## Get Items
 ### URL
-/api/items/:id
+/api/items
 ### METHOD
 GET
 ### URL Params
-:id
+none
 ### Data Params
+none
+### Success Response
+Code: 200 OK
+-{ itemList:
+-  { id: [uuid],
+-    title: [string],
+-    category: [int],   (assign constants)
+-    description: [string],
+-    price: [??],  //whatever v-money gives us
+-    user_id: [int],       
+-    user_firstname: [string],
+-    User_lastname: [string],
+-    date_posted: [date],
+-    sale_status: [string] },
+-   {...}, {...}
+-}
+### Error Response
+Code: 401 UNAUTHORIZED
+Code: 404 NOT FOUND
+Code: 422 BAD ENTRY
+### Notes
+ 
+## Get Items By Category
+### URL
+/api/category/:key
+### METHOD
+GET
+### URL Params
+:key
+## Data Params
 None
 ### Success Response
 Code: 200 OK
@@ -64,7 +88,7 @@ Code: 200 OK
 Code: 401 UNAUTHORIZED
 Code: 404: NOT FOUND
 ### Notes
-Is there a case where we will need to be able to query by item name, or will it always be by seller or item id? I think it’s best to stick with id’s
+
 
 ## Delete Item
 ### URL
@@ -83,8 +107,7 @@ Code: 401 UNAUTHORIZED
 Code: 403 FORBIDDEN
 Code: 404 NOT FOUND
 ### Notes
-Best practices for deleting:
-Should we immediately remove the information from the DB? What sort of problems could arise after a transaction that we would want to have the entry info in order to resolve?
+
  
 ## Edit Item
 ### URL
@@ -109,7 +132,7 @@ Code: 201 Created
 ### Error Response
 401 UNAUTHORIZED 400 BAD REQUEST 404 NOT FOUND 403 FORBIDDEN
 ### Notes
-One or more items need to be passed for database call to be needed. 
+
  
 ## New Item
 ### URL
@@ -155,8 +178,6 @@ none
           confirm:[string],
           siteId:[string]   (8-4-4-4-12)
 }
- 
-     
  
  
 ### Success Response
@@ -257,3 +278,28 @@ Code: 200 OK
 Code: 401 UNAUTHORIZED 
 Code: 404 NOT FOUND 
 Code: 403 FORBIDDEN
+
+
+## Search User
+### URL
+/api/search/:key
+### METHOD
+GET
+### URL Params
+:key  
+### Data Params
+none
+### Success Response
+Code: 200 OK
+{
+     Email:[],
+     Firstname:[],
+     Lastname:[],
+     Phone:[],
+}
+
+### Error Response
+Code: 401 UNAUTHORIZED
+Code: 404 NOT FOUND
+Code: 422 BAD ENTRY
+### Notes
