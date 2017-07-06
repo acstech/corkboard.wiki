@@ -11,7 +11,7 @@ none
 ### Data Params
 none
 ### Success Response
-Code: 200
+Code: 200 OK
 Data: 
 { itemList:
   { id: [uuid],
@@ -48,7 +48,7 @@ GET
 ### Data Params
 None
 ### Success Response
-Code: 200
+Code: 200 OK
 {   id: [uuid],
     title: [string],
     category: [int],   (assign constants)
@@ -63,7 +63,7 @@ Code: 200
  
 ### Error Response
 401 UNAUTHORIZED
-404: Not Found
+404: NOT FOUND
 ### Notes
 Is there a case where we will need to be able to query by item name, or will it always be by seller or item id? I think it’s best to stick with id’s
 
@@ -79,9 +79,10 @@ None
 ### Success Response
 Code: 200 Success
 ### Error Response
+Code: 400 BAD REQUEST
 Code: 401 UNAUTHORIZED
-Code: 400 bad request
-Code: 404 Not Found
+Code: 403 FORBIDDEN
+Code: 404 NOT FOUND
 ### Notes
 Best practices for deleting:
 Should we immediately remove the information from the DB? What sort of problems could arise after a transaction that we would want to have the entry info in order to resolve?
@@ -130,7 +131,7 @@ none
            
 image: [jpg, png,...], ???
 ### Success Response
-Code: 200 Success! Or (201 Created)
+Code: 201 CREATED
 Data: none (or can we return the new “item” and add it to the list to be rendered here?)
 ### Error Response
 Code: 404 Not Found
@@ -160,10 +161,10 @@ none
  
  
 ### Success Response
-201: Created
+201: CREATED
 ### Error Response
+400 BAD REQUEST
 401 UNAUTHORIZED
-400: bad request
 ### Notes
  
  
@@ -192,7 +193,8 @@ Data:
 
 }
 ### Error Response
-401 UNAUTHORIZED 500 INTERNAL SERVER ERROR
+Code: 401 UNAUTHORIZED 
+Code: 500 INTERNAL SERVER ERROR
  
  
 ## Get User
@@ -215,9 +217,8 @@ Data:
      Items:[]
 }
 ### Error Response
-401 UNAUTHORIZED
-Notes
-Should we include a user directory?
+Code: 400 BAD REQUEST
+Code: 401 UNAUTHORIZED
  
  
 ## Update User
@@ -237,7 +238,9 @@ PUT
 ### Success Response
 Code: 200 OK
 ### Error Response
-401 UNAUTHORIZED 404 NOT FOUND 403 FORBIDDEN
+Code: 401 UNAUTHORIZED
+Code: 404 NOT FOUND
+Code: 403 FORBIDDEN
 ### Notes
 
 ## Delete User
@@ -252,6 +255,6 @@ none
 ### Success Response
 Code: 200 OK
 ### Error Response
-401 UNAUTHORIZED 404 NOT FOUND 403 FORBIDDEN
-Notes
-Should we include a user directory?
+Code: 401 UNAUTHORIZED 
+Code: 404 NOT FOUND 
+Code: 403 FORBIDDEN
