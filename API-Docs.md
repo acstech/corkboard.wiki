@@ -140,8 +140,8 @@ Code: 400 bad request
 ### Notes
  
 
-## Title
-RegisterUser
+
+## Register User
 ### URL
 /api/users/register
 ### METHOD
@@ -168,8 +168,7 @@ none
  
  
 
-## Title
-GetUsers
+## Get Users
 ### URL
 api/users/
 ### METHOD
@@ -196,8 +195,7 @@ Data:
 401 UNAUTHORIZED 500 INTERNAL SERVER ERROR
  
  
-## Title
-GetUser
+## Get User
 ### URL
 api/users/:id
 ### METHOD
@@ -222,8 +220,7 @@ Notes
 Should we include a user directory?
  
  
-## Title
-UpdateUser
+## Update User
 ### URL
 api/users/edit/:id
 ### METHOD
@@ -243,8 +240,7 @@ Code: 200 OK
 401 UNAUTHORIZED 404 NOT FOUND 403 FORBIDDEN
 ### Notes
 
-## Title
-DeleteUser
+## Delete User
 ### URL
 api/users/delete/:id
 ### METHOD
