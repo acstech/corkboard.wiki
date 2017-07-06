@@ -208,7 +208,7 @@ none
 
 ## Get Users
 ### URL
-api/users/
+/api/users/
 ### METHOD
 GET
 ### URL Params
@@ -237,7 +237,7 @@ Code: 500 INTERNAL SERVER ERROR
  
 ## Get User
 ### URL
-api/users/:id
+/api/users/:id
 ### METHOD
 GET
 ### URL Params
@@ -262,7 +262,7 @@ Code: 401 UNAUTHORIZED
  
 ## Update User
 ### URL
-api/users/edit/:id
+/api/users/edit/:id
 ### METHOD
 PUT
 ### URL Params
@@ -286,7 +286,7 @@ Code: 403 FORBIDDEN
 
 ## Delete User
 ### URL
-api/users/delete/:id
+/api/users/delete/:id
 ### METHOD
 DELETE
 ### URL Params
