@@ -2,7 +2,7 @@ Welcome to the corkboard wiki!
 
 # API Docs
 ## Get Items
-### URL
+## URL
 /api/items
 ### METHOD
 GET
