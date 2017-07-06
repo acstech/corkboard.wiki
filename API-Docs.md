@@ -27,9 +27,9 @@ Data:
    {...}, {...}
 }
 ### Error Response
-401 UNAUTHORIZED
-404 Not Found
-422 Unprocessable Entry
+Code: 401 UNAUTHORIZED
+Code: 404 NOT FOUND
+Code: 422 BAD ENTRY
 ### Notes
  
 Determining which items are rendered at the top of the page should be done in the front end or at the back end?
@@ -62,8 +62,8 @@ Code: 200 OK
 }
  
 ### Error Response
-401 UNAUTHORIZED
-404: NOT FOUND
+Code: 401 UNAUTHORIZED
+Code: 404: NOT FOUND
 ### Notes
 Is there a case where we will need to be able to query by item name, or will it always be by seller or item id? I think it’s best to stick with id’s
 
