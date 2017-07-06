@@ -107,9 +107,7 @@ PUT
 Code: 201 Created
  
 ### Error Response
-401 UNAUTHORIZED
-Code: 400 bad request
-Code: 404 Not Found
+401 UNAUTHORIZED 400 BAD REQUEST 404 NOT FOUND 403 FORBIDDEN
 ### Notes
 One or more items need to be passed for database call to be needed. 
  
@@ -169,6 +167,33 @@ none
 ### Notes
  
  
+
+## Title
+GetUsers
+### URL
+api/users/
+### METHOD
+GET
+### URL Params
+none
+### Data Params
+none
+### Success Response
+Code: 200 OK
+Data:
+{
+  userList:
+          {
+             Email:[],
+             Firstname:[],
+             Lastname:[],
+             Phone:[],
+             Items:[],
+           }
+
+}
+### Error Response
+401 UNAUTHORIZED 500 INTERNAL SERVER ERROR
  
  
 ## Title
@@ -189,6 +214,7 @@ Data:
      Firstname:[],
      Lastname:[],
      Phone:[],
+     Items:[]
 }
 ### Error Response
 401 UNAUTHORIZED
@@ -214,10 +240,8 @@ PUT
 ### Success Response
 Code: 200 OK
 ### Error Response
-401 UNAUTHORIZED
-404 Not Found
+401 UNAUTHORIZED 404 NOT FOUND 403 FORBIDDEN
 ### Notes
-Should we include a user directory?
 
 ## Title
 DeleteUser
@@ -232,6 +256,6 @@ none
 ### Success Response
 Code: 200 OK
 ### Error Response
-401 UNAUTHORIZED 404 NOT FOUND 
+401 UNAUTHORIZED 404 NOT FOUND 403 FORBIDDEN
 Notes
 Should we include a user directory?
