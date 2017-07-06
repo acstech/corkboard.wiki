@@ -12,7 +12,7 @@ none
 none
 ### Success Response
 Code: 200 OK
-###Data: 
+### Data: 
 { itemList:
   { id: [uuid],
     title: [string],
