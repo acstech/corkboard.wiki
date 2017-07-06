@@ -26,9 +26,7 @@ Code: 200 OK
 -   {...}, {...}
 - }
 ### Error Response
-Code: 401 UNAUTHORIZED
-Code: 404 NOT FOUND
-Code: 422 BAD ENTRY
+Code: 401 UNAUTHORIZED Code: 404 NOT FOUND Code: 422 BAD ENTRY
 ### Notes
  
 ## Get Items
