@@ -12,7 +12,7 @@ none
 none
 ### Success Response
 Code: 200 OK
--{ itemList:
+- { itemList:
 -  { id: [uuid],
 -    title: [string],
 -    category: [int],   (assign constants)
@@ -24,7 +24,7 @@ Code: 200 OK
 -    date_posted: [date],
 -    sale_status: [string] },
 -   {...}, {...}
--}
+- }
 ### Error Response
 Code: 401 UNAUTHORIZED
 Code: 404 NOT FOUND
