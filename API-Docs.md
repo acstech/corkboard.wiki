@@ -218,3 +218,20 @@ Code: 200 OK
 404 Not Found
 ### Notes
 Should we include a user directory?
+
+## Title
+DeleteUser
+### URL
+api/users/delete/:id
+### METHOD
+DELETE
+### URL Params
+:id
+### Data Params
+none
+### Success Response
+Code: 200 OK
+### Error Response
+401 UNAUTHORIZED 404 NOT FOUND 
+Notes
+Should we include a user directory?
