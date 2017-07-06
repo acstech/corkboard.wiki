@@ -88,7 +88,9 @@ Code: 200 OK
  
 ### Error Response
 Code: 204 NO CONTENT
+
 Code: 401 UNAUTHORIZED
+
 Code: 404: NOT FOUND
 ### Notes
 
@@ -106,8 +108,11 @@ None
 Code: 200 Success
 ### Error Response
 Code: 400 BAD REQUEST
+
 Code: 401 UNAUTHORIZED
+
 Code: 403 FORBIDDEN
+
 Code: 404 NOT FOUND
 ### Notes
 
@@ -160,7 +165,9 @@ Code: 201 CREATED
 Data: none (or can we return the new “item” and add it to the list to be rendered here?)
 ### Error Response
 Code: 404 Not Found
+
 Code: 415 unsupported media type
+
 Code: 400 bad request
  
 ### Notes
@@ -187,6 +194,7 @@ none
 201: CREATED
 ### Error Response
 400 BAD REQUEST
+
 401 UNAUTHORIZED
 ### Notes
  
@@ -217,6 +225,7 @@ Data:
 }
 ### Error Response
 Code: 401 UNAUTHORIZED 
+
 Code: 500 INTERNAL SERVER ERROR
  
  
@@ -241,6 +250,7 @@ Data:
 }
 ### Error Response
 Code: 400 BAD REQUEST
+
 Code: 401 UNAUTHORIZED
  
  
@@ -262,7 +272,9 @@ PUT
 Code: 200 OK
 ### Error Response
 Code: 401 UNAUTHORIZED
+
 Code: 404 NOT FOUND
+
 Code: 403 FORBIDDEN
 ### Notes
 
@@ -279,7 +291,9 @@ none
 Code: 200 OK
 ### Error Response
 Code: 401 UNAUTHORIZED 
+
 Code: 404 NOT FOUND 
+
 Code: 403 FORBIDDEN
 
 
@@ -303,6 +317,8 @@ Code: 200 OK
 
 ### Error Response
 Code: 401 UNAUTHORIZED
+
 Code: 404 NOT FOUND
+
 Code: 422 BAD ENTRY
 ### Notes
