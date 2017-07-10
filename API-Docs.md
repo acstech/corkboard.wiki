@@ -449,10 +449,13 @@ POST
 ### URL Params
 None
 ### Data Params
-- {
--     checksum: [string],
--     extension: [string]
-- }
+ 
+  {
+      checksum: [string],
+ 
+      extension: [string] 
+  }
+
 ### Success Response
 Code: 200 Success
 Data: 
