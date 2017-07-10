@@ -10,14 +10,14 @@ POST
 ### URL Params
 none
 ### Data Params
-{ 
-   item: { 
-           title: [string],
-           category: [string],
-           description: [string],
-           price: [double],
-           }
-}
+- { 
+-   item: { 
+-           title: [string],
+-           category: [string],
+-           description: [string],
+-           price: [double],
+-           }
+- }
 
 ### Success Response
 Code: 201 CREATED
@@ -98,15 +98,15 @@ GET
 None
 ### Success Response
 Code: 200 OK
-{   id: [string],
-    itemname: [string],
-    itemcat: [string],
-    itemdesc: [string],
-    itemprice: [float64],
-    userid: [string],       
-    dateposted: [date],
-    salestatus: [string]
-}
+- {   id: [string],
+-    itemname: [string],
+-    itemcat: [string],
+-    itemdesc: [string],
+-    itemprice: [float64],
+-    userid: [string],       
+-    dateposted: [date],
+-    salestatus: [string]
+- }
  
 ### Error Response
 Code: 204 NO CONTENT
@@ -143,12 +143,12 @@ PUT
 ### URL Params
 :id
 ### Data Params
- { 
-        itemname: [string], 
-        itemcat: [string],
-        itemdesc: [string],
-        itemprice: [string]
-}
+- { 
+-        itemname: [string], 
+-        itemcat: [string],
+-        itemdesc: [string],
+-        itemprice: [string]
+- }
  
 ### Success Response
 Code: 201 Created
@@ -172,12 +172,12 @@ POST
 ### URL Params
 none
 ### Data Params
-{
-          Email: [string],
-          password:[string],
-          confirm:[string],
-          siteId:[string]   (8-4-4-4-12)
-}
+- {
+-          Email: [string],
+-          password:[string],
+-          confirm:[string],
+-          siteId:[string]   (8-4-4-4-12)
+- }
   
 ### Success Response
 201: CREATED
@@ -195,19 +195,18 @@ POST
 ### URL Params
 none
 ### Data Params
-{
-   Email: [string],
-   password: [string],
-   siteId: [string] (8-4-4-4-12)
-
-} 
+- {
+-   Email: [string],
+-   password: [string],
+-   siteId: [string] (8-4-4-4-12)
+- } 
 
 ### Success Response
 Code: 200 Success
 Data:
-{
-    token: [jwt Raw Token] 
-}
+- {
+-    token: [jwt Raw Token] 
+- }
 ### Error Response
 Code: 401 Unauthorized
 Code: 400 Bad Request
@@ -225,19 +224,18 @@ none
 ### Success Response
 Code: 200 OK
 Data:
-{
-      {
-          id: [string], 
-          email:[string],
-          firstname:[string],
-          lastname:[string],
-          phone:[string],
-          zipcode: [string],
-          picid: [string],
-          url: [string],
-       }
-
-}
+- {
+-      {
+-          id: [string], 
+-          email:[string],
+-          firstname:[string],
+-          lastname:[string],
+-          phone:[string],
+-          zipcode: [string],
+-          picid: [string],
+-          url: [string],
+-       }
+- }
 ### Error Response
 Code: 400 Bad Request
 Code: 401 UNAUTHORIZED 
@@ -257,17 +255,17 @@ none
 ### Success Response
 Code: 200 OK
 Data:
-{
-          id: [string], 
-          email:[string],
-          firstname:[string],
-          lastname:[string],
-          phone:[string],
-          zipcode: [string],
-          picid: [string],
-          url: [string],
-          items:[[]Item]
-       }
+- {
+-          id: [string], 
+-          email:[string],
+-          firstname:[string],
+-          lastname:[string],
+-          phone:[string],
+-          zipcode: [string],
+-          picid: [string],
+-          url: [string],
+-          items:[[]Item]
+-       }
 ### Error Response
 Code: 400 BAD REQUEST
 
@@ -282,13 +280,13 @@ PUT
 ### URL Params
 :id
 ### Data Params
-{ 
-     firstname:[string],
-     lastname:[string],
-     email:[string],
-     phone:[string],
-     zipcode:[string]
-}
+- { 
+-     firstname:[string],
+-     lastname:[string],
+-     email:[string],
+-     phone:[string],
+-     zipcode:[string]
+- }
 ### Success Response
 Code: 200 OK
 ### Error Response
@@ -323,17 +321,17 @@ GET
 none
 ### Success Response
 Code: 200 OK
-{
-    id: [string], 
-    email:[string],
-    firstname:[string],
-    lastname:[string],
-    phone:[string],
-    zipcode: [string],
-    picid: [string],
-    url: [string],
-    items:[[]Item] 
-}
+- {
+-    id: [string], 
+-    email:[string],
+-    firstname:[string],
+-    lastname:[string],
+-    phone:[string],
+-    zipcode: [string],
+-    picid: [string],
+-    url: [string],
+-    items:[[]Item] 
+- }
 
 ### Error Response
 Code: 401 UNAUTHORIZED
@@ -348,16 +346,17 @@ POST
 ### URL Params
 None
 ### Data Params
-{
-     checksum: [string],
-     extension: [string]
-}
+- {
+-     checksum: [string],
+-     extension: [string]
+- }
 ### Success Response
 Code: 200 Success
-Data: {
-picid: string,
-url: string
-}
+Data: 
+- {
+- picid: string,
+- url: string
+- }
 ### Notes
 Checksum is an MD5 hash of the image file you wish to upload. 
 Extension is the file extension of the file you wish to upload ("jpg", "png", etc)
