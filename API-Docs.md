@@ -170,11 +170,12 @@ image: [jpg, png,...], ???
 Code: 201 CREATED
 Data: none (or can we return the new “item” and add it to the list to be rendered here?)
 ### Error Response
-Code: 404 Not Found
 
-Code: 415 unsupported media type
+Code: 400 BAD REQUEST
 
-Code: 400 bad request
+Code: 404 NOT FOUND
+
+Code: 415 UNSUPPORTED MEDIA TYPE
  
 ### Notes
  
