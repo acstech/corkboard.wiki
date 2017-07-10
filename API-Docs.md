@@ -2,6 +2,13 @@ Welcome to the corkboard wiki!
 
 # API Docs
 
+items: 
+     {
+     "itemname":"mono"
+     }
+
+
+
 ## New Item
 ### URL
 /api/items/new
