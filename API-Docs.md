@@ -194,7 +194,7 @@ PUT
  
         itemprice: [string]
  
-   }
+    }
  
 ### Success Response
 Code: 201 Created
@@ -218,12 +218,17 @@ POST
 ### URL Params
 none
 ### Data Params
-- {
--          Email: [string],
--          password:[string],
--          confirm:[string],
--          siteId:[string]   (8-4-4-4-12)
-- }
+ 
+     {
+           Email: [string],
+ 
+           password:[string],
+ 
+           confirm:[string],
+ 
+           siteId:[string]   (8-4-4-4-12)
+    
+     }
   
 ### Success Response
 201: CREATED
