@@ -283,18 +283,30 @@ none
 ### Success Response
 Code: 200 OK
 Data:
-- {
--      {
--          id: [string], 
--          email:[string],
--          firstname:[string],
--          lastname:[string],
--          phone:[string],
--          zipcode: [string],
--          picid: [string],
--          url: [string],
--       }
-- }
+ 
+  {
+ 
+      {
+ 
+          id: [string], 
+ 
+          email:[string],
+ 
+          firstname:[string],
+ 
+          lastname:[string],
+ 
+          phone:[string],
+ 
+          zipcode: [string],
+ 
+          picid: [string],
+ 
+          url: [string],
+ 
+       }
+ 
+    }
 ### Error Response
 Code: 400 Bad Request
 Code: 401 UNAUTHORIZED 
