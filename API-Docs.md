@@ -307,6 +307,7 @@ Data:
        }
  
     }
+
 ### Error Response
 Code: 400 Bad Request
 Code: 401 UNAUTHORIZED 
@@ -326,17 +327,29 @@ none
 ### Success Response
 Code: 200 OK
 Data:
-- {
--          id: [string], 
--          email:[string],
--          firstname:[string],
--          lastname:[string],
--          phone:[string],
--          zipcode: [string],
--          picid: [string],
--          url: [string],
--          items:[[]Item]
--       }
+ 
+     {
+ 
+           id: [string], 
+ 
+           email:[string],
+ 
+           firstname:[string],
+ 
+           lastname:[string],
+ 
+           phone:[string],
+ 
+           zipcode: [string],
+ 
+           picid: [string],
+ 
+           url: [string],
+ 
+           items:[[]Item]
+ 
+       }
+
 ### Error Response
 Code: 400 BAD REQUEST
 
