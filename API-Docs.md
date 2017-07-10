@@ -90,7 +90,7 @@ none
 ### Success Response
 Code: 200 OK
  
-{
+ {
      id: [string],
  
      itemname: [string],
@@ -107,7 +107,7 @@ Code: 200 OK
  
      sale_status: [string] 
    
-}
+ }
 ### Error Response
 Code: 204 NO CONTENT
 
