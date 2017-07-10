@@ -462,13 +462,13 @@ None
 Code: 200 Success
 Data: 
  
-  {
+   {
  
-  picid: string,
+   picid: string,
  
-  url: string
+   url: string
  
-  }
+   }
 ### Notes
 Checksum is an MD5 hash of the image file you wish to upload. 
 Extension is the file extension of the file you wish to upload ("jpg", "png", etc)
