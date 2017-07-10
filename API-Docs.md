@@ -246,18 +246,26 @@ POST
 ### URL Params
 none
 ### Data Params
-- {
--   Email: [string],
--   password: [string],
--   siteId: [string] (8-4-4-4-12)
-- } 
+ 
+    {
+ 
+    Email: [string],
+ 
+    password: [string],
+ 
+    siteId: [string] (8-4-4-4-12)
+ 
+    } 
 
 ### Success Response
 Code: 200 Success
 Data:
-- {
--    token: [jwt Raw Token] 
-- }
+ 
+    {
+   
+     token: [jwt Raw Token] 
+   
+    }
 ### Error Response
 Code: 401 Unauthorized
 Code: 400 Bad Request
