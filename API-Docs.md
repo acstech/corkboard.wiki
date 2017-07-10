@@ -195,8 +195,7 @@ none
           confirm:[string],
           siteId:[string]   (8-4-4-4-12)
 }
- 
- 
+  
 ### Success Response
 201: CREATED
 ### Error Response
@@ -205,7 +204,19 @@ none
 401 UNAUTHORIZED
 ### Notes
  
- 
+## Authenticate
+### URL
+/api/users/ 
+### METHOD
+POST
+### URL Params
+none
+### Data Params
+none
+### Success Response
+Code: 
+Data:
+### Error Response
 
 ## Get Users
 ### URL
