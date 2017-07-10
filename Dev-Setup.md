@@ -1,4 +1,5 @@
 #Environment Variables
+
 -CB_CONNECTION=couchbase://localhost
 -CB_BUCKET=default
 -CB_PRIVATE_RSA=id_rsa (optional)
@@ -7,6 +8,7 @@
 
 
 #Tools
+
 -API layer: Golang 
 -Image Storage Interface: Amazon S3
 -Database: Couchbase
