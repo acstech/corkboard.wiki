@@ -13,23 +13,20 @@ none
 { 
    item: { 
            title: [string],
-           category: [int],
+           category: [string],
            description: [string],
            price: [double],
            }
 }
-           
-image: [jpg, png,...], ???
+
 ### Success Response
 Code: 201 CREATED
 Data: none (or can we return the new “item” and add it to the list to be rendered here?)
 ### Error Response
 
 Code: 400 BAD REQUEST
+Code: 401 Unauthorized
 
-Code: 404 NOT FOUND
-
-Code: 415 UNSUPPORTED MEDIA TYPE
  
 ### Notes
  
@@ -45,26 +42,25 @@ none
 none
 ### Success Response
 Code: 200 OK
-- { itemList:
--  { id: [uuid],
--    title: [string],
--    category: [int],   (assign constants)
--    description: [string],
--    price: [??],  //whatever v-money gives us
--    user_id: [int],       
--    user_firstname: [string],
--    User_lastname: [string],
+- { 
+-  { id: [string],
+-    itemname: [string],
+-    itemcat: [string],   
+-    itemdesc: [string],
+-    price: [float64],
+-    userid: [string],       
 -    date_posted: [date],
 -    sale_status: [string] },
 -   {...}, {...}
 - }
 ### Error Response
 Code: 204 NO CONTENT
+Code: 400 Bad Request
 
 Code: 401 UNAUTHORIZED 
 ### Notes
  
-## Get Item By Id
+## GetItemById
 ### URL
 /api/items/:id
 ### METHOD
@@ -75,28 +71,23 @@ GET
 none
 ### Success Response
 Code: 200 OK
--  { id: [uuid],
--    title: [string],
--    category: [int],   (assign constants)
+-  { id: [string],
+-    itemname: [string],
+-    itemcat: [string],  
 -    description: [string],
--    price: [??],  //whatever v-money gives us
--    user_id: [int],       
--    user_firstname: [string],
--    User_lastname: [string],
+-    price: [float64], 
+-    userid: [string],       
 -    date_posted: [date],
--    sale_status: [string] },
--   {...}, {...}
+-    sale_status: [string] }
 ### Error Response
 Code: 204 NO CONTENT
 
 Code: 401 UNAUTHORIZED
+Code: 400 Bad Request
 
-Code: 404 NOT FOUND
-
-Code: 422 BAD ENTRY
 ### Notes
  
-## Get Items By Category
+## GetItemsByCategory
 ### URL
 /api/category/:key
 ### METHOD
@@ -107,24 +98,21 @@ GET
 None
 ### Success Response
 Code: 200 OK
-{   id: [uuid],
-    title: [string],
-    category: [int],   (assign constants)
-    description: [string],
-    price: [double],
-    primary_pic: [?],
-    user_id: [int],       
-    user_firstname: [string]
-    date_posted: [date],
-    sale_status: [string]
+{   id: [string],
+    itemname: [string],
+    itemcat: [string],
+    itemdesc: [string],
+    itemprice: [float64],
+    userid: [string],       
+    dateposted: [date],
+    salestatus: [string]
 }
  
 ### Error Response
 Code: 204 NO CONTENT
-
+Code: 400 Bad Request
 Code: 401 UNAUTHORIZED
 
-Code: 404: NOT FOUND
 ### Notes
 
 
@@ -140,13 +128,10 @@ None
 ### Success Response
 Code: 200 Success
 ### Error Response
-Code: 400 BAD REQUEST
-
+Code: 400 Bad Request
 Code: 401 UNAUTHORIZED
-
 Code: 403 FORBIDDEN
 
-Code: 404 NOT FOUND
 ### Notes
 
  
@@ -158,13 +143,11 @@ PUT
 ### URL Params
 :id
 ### Data Params
-{ 
-   item: { 
-           title: [string], 
-           category: [int],
-           description: [string],
-           price: [double],
-           }
+ { 
+        itemname: [string], 
+        itemcat: [string],
+        itemdesc: [string],
+        itemprice: [string]
 }
  
 ### Success Response
@@ -220,9 +203,15 @@ none
 } 
 
 ### Success Response
-Code: 
+Code: 200 Success
 Data:
+{
+    token: [jwt Raw Token] 
+}
 ### Error Response
+Code: 401 Unauthorized
+Code: 400 Bad Request
+Not in JSON Format!
 
 ## Get Users
 ### URL
@@ -237,17 +226,20 @@ none
 Code: 200 OK
 Data:
 {
-  userList:
-          {
-             Email:[],
-             Firstname:[],
-             Lastname:[],
-             Phone:[],
-             Items:[],
-           }
+      {
+          id: [string], 
+          email:[string],
+          firstname:[string],
+          lastname:[string],
+          phone:[string],
+          zipcode: [string],
+          picid: [string],
+          url: [string],
+       }
 
 }
 ### Error Response
+Code: 400 Bad Request
 Code: 401 UNAUTHORIZED 
 
 Code: 500 INTERNAL SERVER ERROR
@@ -266,12 +258,16 @@ none
 Code: 200 OK
 Data:
 {
-     Email:[],
-     Firstname:[],
-     Lastname:[],
-     Phone:[],
-     Items:[]
-}
+          id: [string], 
+          email:[string],
+          firstname:[string],
+          lastname:[string],
+          phone:[string],
+          zipcode: [string],
+          picid: [string],
+          url: [string],
+          items:[[]Item]
+       }
 ### Error Response
 Code: 400 BAD REQUEST
 
@@ -286,19 +282,17 @@ PUT
 ### URL Params
 :id
 ### Data Params
-{
-     Email:[],
-     Firstname:[],
-     Lastname:[],
-     Phone:[],
+{ 
+     firstname:[string],
+     lastname:[string],
+     email:[string],
+     phone:[string],
+     zipcode:[string]
 }
 ### Success Response
 Code: 200 OK
 ### Error Response
 Code: 401 UNAUTHORIZED
-
-Code: 404 NOT FOUND
-
 Code: 403 FORBIDDEN
 ### Notes
 
@@ -315,9 +309,6 @@ none
 Code: 200 OK
 ### Error Response
 Code: 401 UNAUTHORIZED 
-
-Code: 404 NOT FOUND 
-
 Code: 403 FORBIDDEN
 
 
@@ -333,18 +324,20 @@ none
 ### Success Response
 Code: 200 OK
 {
-     Email:[],
-     Firstname:[],
-     Lastname:[],
-     Phone:[],
+    id: [string], 
+    email:[string],
+    firstname:[string],
+    lastname:[string],
+    phone:[string],
+    zipcode: [string],
+    picid: [string],
+    url: [string],
+    items:[[]Item] 
 }
 
 ### Error Response
 Code: 401 UNAUTHORIZED
-
-Code: 404 NOT FOUND
-
-Code: 422 BAD ENTRY
+Code: 400 Bad Request
 ### Notes
 
 ## NewImageURL
@@ -356,12 +349,12 @@ POST
 None
 ### Data Params
 {
-checksum: string,
-extension: string
+     checksum: [string],
+     extension: [string]
 }
 ### Success Response
 Code: 200 Success
-{
+Data: {
 picid: string,
 url: string
 }
