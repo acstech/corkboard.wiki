@@ -90,7 +90,7 @@ none
 ### Success Response
 Code: 200 OK
  
- {
+    {
      id: [string],
  
      itemname: [string],
@@ -107,7 +107,7 @@ Code: 200 OK
  
      sale_status: [string] 
    
- }
+     }
 ### Error Response
 Code: 204 NO CONTENT
 
@@ -127,15 +127,26 @@ GET
 None
 ### Success Response
 Code: 200 OK
-- {   id: [string],
--    itemname: [string],
--    itemcat: [string],
--    itemdesc: [string],
--    itemprice: [float64],
--    userid: [string],       
--    dateposted: [date],
--    salestatus: [string]
-- }
+
+    {
+ 
+     id: [string],
+ 
+     itemname: [string],
+ 
+     itemcat: [string],
+ 
+     itemdesc: [string],
+ 
+     itemprice: [float64],
+ 
+     userid: [string],       
+ 
+     dateposted: [date],
+ 
+     salestatus: [string]
+ 
+     }
  
 ### Error Response
 Code: 204 NO CONTENT
