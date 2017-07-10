@@ -1,6 +1,39 @@
 Welcome to the corkboard wiki!
 
 # API Docs
+
+## New Item
+### URL
+/api/items/new
+### METHOD
+POST
+### URL Params
+none
+### Data Params
+{ 
+   item: { 
+           title: [string],
+           category: [int],
+           description: [string],
+           price: [double],
+           }
+}
+           
+image: [jpg, png,...], ???
+### Success Response
+Code: 201 CREATED
+Data: none (or can we return the new “item” and add it to the list to be rendered here?)
+### Error Response
+
+Code: 400 BAD REQUEST
+
+Code: 404 NOT FOUND
+
+Code: 415 UNSUPPORTED MEDIA TYPE
+ 
+### Notes
+ 
+
 ## Get Items
 ### URL
 /api/items
@@ -146,39 +179,6 @@ Code: 201 Created
 
 403 FORBIDDEN
 ### Notes
-
- 
-## New Item
-### URL
-/api/items/new
-### METHOD
-POST
-### URL Params
-none
-### Data Params
-{ 
-   item: { 
-           title: [string],
-           category: [int],
-           description: [string],
-           price: [double],
-           }
-}
-           
-image: [jpg, png,...], ???
-### Success Response
-Code: 201 CREATED
-Data: none (or can we return the new “item” and add it to the list to be rendered here?)
-### Error Response
-
-Code: 400 BAD REQUEST
-
-Code: 404 NOT FOUND
-
-Code: 415 UNSUPPORTED MEDIA TYPE
- 
-### Notes
- 
 
 
 ## Register User
