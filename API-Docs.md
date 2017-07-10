@@ -206,13 +206,19 @@ none
  
 ## Authenticate
 ### URL
-/api/users/ 
+/api/users/auth 
 ### METHOD
 POST
 ### URL Params
 none
 ### Data Params
-none
+{
+   Email: [string],
+   password: [string],
+   siteId: [string] (8-4-4-4-12)
+
+} 
+
 ### Success Response
 Code: 
 Data:
