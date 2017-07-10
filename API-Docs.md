@@ -346,3 +346,26 @@ Code: 404 NOT FOUND
 
 Code: 422 BAD ENTRY
 ### Notes
+
+## NewImageURL
+### URL
+/api/images/new
+### METHOD
+POST
+### URL Params
+None
+### Data Params
+{
+checksum: string,
+extension: string
+}
+### Success Response
+Code: 200 Success
+{
+picid: string,
+url: string
+}
+### Notes
+Checksum is an MD5 hash of the image file you wish to upload. 
+Extension is the file extension of the file you wish to upload ("jpg", "png", etc)
+Once you have obtained the presigned URL for the image you wish to upload, make a put request to the URL with the file in the request Body
