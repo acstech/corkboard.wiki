@@ -364,13 +364,21 @@ PUT
 ### URL Params
 :id
 ### Data Params
-- { 
--     firstname:[string],
--     lastname:[string],
--     email:[string],
--     phone:[string],
--     zipcode:[string]
-- }
+ 
+    { 
+ 
+      firstname:[string],
+ 
+      lastname:[string],
+ 
+      email:[string],
+ 
+      phone:[string],
+ 
+      zipcode:[string]
+ 
+   } 
+
 ### Success Response
 Code: 200 OK
 ### Error Response
@@ -405,17 +413,28 @@ GET
 none
 ### Success Response
 Code: 200 OK
-- {
--    id: [string], 
--    email:[string],
--    firstname:[string],
--    lastname:[string],
--    phone:[string],
--    zipcode: [string],
--    picid: [string],
--    url: [string],
--    items:[[]Item] 
-- }
+   
+     {
+ 
+     id: [string], 
+ 
+     email:[string],
+ 
+     firstname:[string],
+ 
+     lastname:[string],
+ 
+     phone:[string],
+ 
+     zipcode: [string],
+ 
+     picid: [string],
+ 
+     url: [string],
+ 
+    items:[[]Item] 
+ 
+    }
 
 ### Error Response
 Code: 401 UNAUTHORIZED
