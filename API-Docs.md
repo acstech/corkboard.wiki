@@ -16,13 +16,13 @@ none
        
        { 
 
-   title: [string],
+        title: [string],
 
-   category: [string],
+        category: [string],
 
-   description: [string],
+        description: [string],
 
-   price: [double],
+        price: [double],
 
         }
 
