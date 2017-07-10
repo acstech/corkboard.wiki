@@ -9,8 +9,7 @@
 
 # Tools
 
-- API layer: Golang 
+- API Layer Language: Go
 - Image Storage Interface: Amazon S3
 - Database: Couchbase
 - Front End SPA: Vue.JS
-- CSS framework: Bootstrap
