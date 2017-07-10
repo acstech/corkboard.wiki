@@ -12,7 +12,6 @@ POST
 none
 ### Data Params
   
- { 
        
        { 
 
@@ -26,7 +25,6 @@ none
 
         }
 
- }
 
 ### Success Response
 Code: 201 CREATED
