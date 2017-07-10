@@ -13,7 +13,7 @@ none
 ### Data Params
   
        
-       { 
+        { 
 
         title: [string],
 
@@ -49,17 +49,26 @@ none
 none
 ### Success Response
 Code: 200 OK
-- { 
--  { id: [string],
--    itemname: [string],
--    itemcat: [string],   
--    itemdesc: [string],
--    price: [float64],
--    userid: [string],       
--    date_posted: [date],
--    sale_status: [string] },
--   {...}, {...}
-- }
+      { 
+           { id: [string],
+
+           itemname: [string],
+
+           itemcat: [string],   
+
+           itemdesc: [string],
+
+           price: [float64],
+
+           userid: [string],       
+
+           date_posted: [date],
+
+           sale_status: [string]
+           
+           },
+           
+       }
 ### Error Response
 Code: 204 NO CONTENT
 Code: 400 Bad Request
