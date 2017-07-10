@@ -11,12 +11,12 @@ POST
 none
 ### Data Params
 - { 
--   item: { 
--           title: [string],
--           category: [string],
--           description: [string],
--           price: [double],
--           }
+-  item: { 
+-  title: [string],
+-  category: [string],
+-  description: [string],
+-  price: [double],
+-  }
 - }
 
 ### Success Response
