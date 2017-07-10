@@ -1,4 +1,4 @@
-#Environment Variables
+# Environment Variables
 
 - CB_CONNECTION=couchbase://localhost
 - CB_BUCKET=default
@@ -7,7 +7,7 @@
 - CB_ENVIRONMENT=dev
 
 
-#Tools
+# Tools
 
 - API layer: Golang 
 - Image Storage Interface: Amazon S3
