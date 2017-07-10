@@ -183,12 +183,18 @@ PUT
 ### URL Params
 :id
 ### Data Params
-- { 
--        itemname: [string], 
--        itemcat: [string],
--        itemdesc: [string],
--        itemprice: [string]
-- }
+ 
+    { 
+ 
+        itemname: [string], 
+ 
+        itemcat: [string],
+ 
+        itemdesc: [string],
+ 
+        itemprice: [string]
+ 
+   }
  
 ### Success Response
 Code: 201 Created
