@@ -2,15 +2,6 @@ Welcome to the corkboard wiki!
 
 # API Docs
 
-items: 
-
-     {
-
-     "itemname":"mono"
-
-     }
-
-
 
 ## New Item
 ### URL
@@ -20,14 +11,21 @@ POST
 ### URL Params
 none
 ### Data Params
-- { 
--  item: { 
--  title: [string],
--  category: [string],
--  description: [string],
--  price: [double],
--  }
-- }
+   { 
+
+   item: { 
+
+   title: [string],
+
+   category: [string],
+
+   description: [string],
+
+   price: [double],
+
+   }
+
+ }
 
 ### Success Response
 Code: 201 CREATED
