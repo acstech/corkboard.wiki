@@ -19,5 +19,5 @@ A .env file should include the following environment variables to instantiate a 
 #Data Standards
 
 -Passwords must be at least 7 characters long
--Email addresses must be in the following format: "a@a.b", where "a" is at least one character and "b" is at --least two characters.
+-Email addresses must be in the following format: "a@a.b", where "a" is at least one character and "b" is at least two characters.
 -Phone numbers must be entered in the following format: "(123) - 123-1234"
