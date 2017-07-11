@@ -16,8 +16,8 @@ A .env file should include the following environment variables to instantiate a 
 - Database: Couchbase
 - Front End SPA: Vue.JS
 
-#Data Standards
+# Data Standards
 
--Passwords must be at least 7 characters long
--Email addresses must be in the following format: "a@a.b", where "a" is at least one character and "b" is at least two characters.
--Phone numbers must be entered in the following format: "(123) - 123-1234"
+- Passwords must be at least 7 characters long
+- Email addresses must be in the following format: "a@a.b", where "a" is at least one character and "b" is at least two characters.
+- Phone numbers must be entered in the following format: "(123) - 123-1234"
