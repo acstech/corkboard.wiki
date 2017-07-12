@@ -6,8 +6,7 @@
 - Front End SPA: Vue.JS
 
 # Environment Variables
-A .env file should include the following environment variables to instantiate a CouchBase server for document storage. No bucket password necessary.
-
+A .env file should include the following environment variables to connect to your local CouchBase server for document storage.
 
 - CB_CONNECTION=couchbase://localhost
 - CB_BUCKET=default
