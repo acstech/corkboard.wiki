@@ -3,16 +3,15 @@
 - API Layer Language: Go
 - Image Storage Interface: Amazon S3
 - Database: Couchbase
-- Front End SPA: Vue.JS
 
 # Environment Variables
 A .env file should include the following environment variables to connect to your local CouchBase server for document storage.
 
-- CB_CONNECTION=couchbase://localhost
-- CB_BUCKET=default
-- CB_PRIVATE_RSA=id_rsa (optional)
-- CB_PORT=8080
-- CB_ENVIRONMENT=dev
+- CB_CONNECTION: CouchBase connection string (e.g. "couchbase://localhost")
+- CB_BUCKET: Name of your CouchBase data bucket
+- CB_PRIVATE_RSA: Name of file of private RSA key in PEM format (optional)
+- CB_PORT: API port name for server connection
+- CB_ENVIRONMENT: Tells API what stage you are working in for BLOB storage configuration; "dev" if working in development
 
 
 
