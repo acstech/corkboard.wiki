@@ -1,7 +1,7 @@
 # Dev Tools
 
 - API Layer Language: Go
-- Image Storage Interface: Amazon S3
+- Image Storage Interface: AWS S3
 - Database: Couchbase
 
 # Environment Variables
@@ -11,7 +11,7 @@ A .env file should include the following environment variables to connect to you
 - CB_BUCKET: Name of your CouchBase data bucket
 - CB_PRIVATE_RSA: Name of file of private RSA key in PEM format (optional)
 - CB_PORT: API port number for server connection
-- CB_ENVIRONMENT: Tells API what stage you are working in for BLOB storage configuration; "dev" if working in development
+- CB_ENVIRONMENT: Tells API what stage you are working in for AWS storage configuration; "dev" if working in development
 
 
 
