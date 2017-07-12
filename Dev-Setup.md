@@ -15,7 +15,7 @@ A .env file should include the following environment variables to connect to you
 
 
 
-# Data Standards
+# Minimum Data Standards
 
 - Passwords must be at least 7 characters long
 - Email addresses must be in the following format: "a@a.b", where "a" is at least one character and "b" is at least two characters.
