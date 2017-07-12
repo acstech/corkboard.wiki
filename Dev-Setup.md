@@ -1,3 +1,10 @@
+# Tools
+
+- API Layer Language: Go
+- Image Storage Interface: Amazon S3
+- Database: Couchbase
+- Front End SPA: Vue.JS
+
 # Environment Variables
 A .env file should include the following environment variables to instantiate a CouchBase server for document storage. No bucket password necessary.
 
@@ -9,12 +16,6 @@ A .env file should include the following environment variables to instantiate a 
 - CB_ENVIRONMENT=dev
 
 
-# Tools
-
-- API Layer Language: Go
-- Image Storage Interface: Amazon S3
-- Database: Couchbase
-- Front End SPA: Vue.JS
 
 # Data Standards
 
