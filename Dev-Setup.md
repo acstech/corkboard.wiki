@@ -9,7 +9,7 @@ A .env file should include the following environment variables to connect to you
 
 - CB_CONNECTION: CouchBase connection string (e.g. "couchbase://localhost")
 - CB_BUCKET: Name of your CouchBase data bucket
-- CB_PRIVATE_RSA: Name of file of private RSA key in PEM format (optional)
+- CB_PRIVATE_RSA: Name of file of private RSA key in PEM format (If this is missing, one should be automatically generated)
 - CB_PORT: API port number for server connection
 - CB_ENVIRONMENT: Tells API what stage you are working in for AWS storage configuration; "dev" if working in development
 
