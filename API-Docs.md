@@ -15,14 +15,15 @@ none
        
         { 
 
-        title: [string],
+        name: [string],
 
         category: [string],
 
         description: [string],
 
-        price: [double],
+        price: [string],
 
+        salestatus: [string]
         }
 
 
@@ -55,19 +56,19 @@ Code: 200 OK
             
            id: [string],
 
-           itemname: [string],
+           name: [string],
 
-           itemcat: [string],   
+           category: [string],   
 
-           itemdesc: [string],
+           description: [string],
 
            price: [float64],
 
            userid: [string],       
 
-           date_posted: [date],
+           date: [time.Time],
 
-           sale_status: [string]
+           salestatus: [string]
            
            },      
     }
@@ -93,9 +94,9 @@ Code: 200 OK
     {
      id: [string],
  
-     itemname: [string],
+     name: [string],
 
-     itemcat: [string],  
+     category: [string],  
  
      description: [string],
 
@@ -103,9 +104,9 @@ Code: 200 OK
  
      userid: [string],       
  
-     date_posted: [date],
+     date: [time.Time],
  
-     sale_status: [string] 
+     salestatus: [string] 
    
      }
 ### Error Response
@@ -132,17 +133,17 @@ Code: 200 OK
  
      id: [string],
  
-     itemname: [string],
+     name: [string],
  
-     itemcat: [string],
+     category: [string],
  
-     itemdesc: [string],
+     description: [string],
  
-     itemprice: [float64],
+     price: [float64],
  
      userid: [string],       
  
-     dateposted: [date],
+     date: [time.Time],
  
      salestatus: [string]
  
@@ -186,13 +187,15 @@ PUT
  
     { 
  
-        itemname: [string], 
+        name: [string], 
  
-        itemcat: [string],
+        category: [string],
  
-        itemdesc: [string],
+        description: [string],
  
-        itemprice: [string]
+        price: [string],
+        
+        salestatus: [string]
  
     }
  
@@ -203,8 +206,6 @@ Code: 201 Created
 401 UNAUTHORIZED 
 
 400 BAD REQUEST 
-
-404 NOT FOUND 
 
 403 FORBIDDEN
 ### Notes
@@ -220,7 +221,7 @@ none
 ### Data Params
  
      {
-           Email: [string],
+           email: [string],
  
            password:[string],
  
@@ -249,7 +250,7 @@ none
  
     {
  
-    Email: [string],
+    email: [string],
  
     password: [string],
  
@@ -302,9 +303,9 @@ Data:
  
           picid: [string],
  
-          url: [string],
+          url: [string]
  
-       }
+       }, {...}, {...}
  
     }
 
@@ -374,6 +375,8 @@ PUT
       email:[string],
  
       phone:[string],
+
+      picid: [string],
  
       zipcode:[string]
  
@@ -452,8 +455,6 @@ None
  
      {
  
-      checksum: [string],
- 
       extension: [string] 
   
      }
@@ -469,7 +470,6 @@ Data:
      url: string
  
      }
-### Notes
-Checksum is an MD5 hash of the image file you wish to upload. 
+### Notes 
 Extension is the file extension of the file you wish to upload ("jpg", "png", etc)
-Once you have obtained the presigned URL for the image you wish to upload, make a put request to the URL with the file in the request Body
+Once you have obtained the presigned URL for the image you wish to upload, make a put request to the URL with the file in the request Body. A url to reference/get the image will be provided when you get a user or item object
