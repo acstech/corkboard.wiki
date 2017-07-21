@@ -16,13 +16,13 @@ A .env file should include the following environment variables to connect to you
 
 
 # API Data Standards
-##Users
+## Users
 - User passwords must be between 8 and 20 characters. 
 - Email addresses must be in the following format: "a@a.b", where "a" is at least one character and "b" is at least two characters; emails must be less than 150 characters. This field is required.
 - First and last name fields cannot be more than 30 characters.
 - Various phone number formats are supported, including: "1 8034328484" and "(803) 321 - 3245". Length is enforced.
 - Zip code fields cannot extend 5 characters.
-##Items
+## Items
 - Item name (name) must be no more than 180 characters. This is a required field. 
 - Item category (category)must be no more than 25 characters. This is a required field. 
 - Item description (description) must be no more than 500 characters. This is a required field. 
