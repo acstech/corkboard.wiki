@@ -1,8 +1,8 @@
 # Dev Tools
 
-- API Layer Language: Go
-- Image Storage Interface: AWS S3
-- Database: Couchbase
+- API Layer Language: Go 1.8.3
+- Image Storage Interface: AWS S3 Storage
+- Database: Couchbase 4.6.2 Enterprise Edition
 
 # Environment Variables
 A .env file should include the following environment variables to connect to your local CouchBase server for document storage.
@@ -23,4 +23,9 @@ A .env file should include the following environment variables to connect to you
 - Various phone number formats are supported, including: "1 8034328484" and "(803) 321 - 3245". Length is enforced.
 - Zip code fields cannot extend 5 characters.
 
-- 
+- Item name (name) must be no more than 180 characters. This is a required field. 
+- Item category (category)must be no more than 25 characters. This is a required field. 
+- Item description (description) must be no more than 500 characters. This is a required field. 
+- Item price (price) cannot be more than '10000000'. 
+- The Item picture array (picid) cannot contain more than 5 pictures.
+- Item status (status) cannot contain more than 20 characters. 
