@@ -13,7 +13,8 @@ A .env file should include the following environment variables to connect to you
 - CB_PORT: API port number for server connection
 - CB_ENVIRONMENT: Tells API what stage you are working in for AWS storage configuration; "dev" if working in development
 
-
+# Startup
+To run the API, the "main.go" file is located in "cmd/corkboard/main.go"
 
 # API Data Standards
 ## Users
