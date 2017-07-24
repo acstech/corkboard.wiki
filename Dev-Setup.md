@@ -4,10 +4,13 @@
 - Image Storage Interface: AWS S3 Storage
 - Database: Couchbase 4.6.2 Enterprise Edition
 
-# Environment Variables
-A .env file should include the following environment variables to connect to your local CouchBase server for document storage.
+# Couchbase
+CorkBoard uses Couchbase to store data in both development and production stages. The API requires a local Couchbase data bucket to run its test file, but it will clean up all the data it uses. 
 
-- CB_CONNECTION: CouchBase connection string (e.g. "couchbase://localhost")
+# Environment Variables
+A .env file must include the following environment variables. 
+
+- CB_CONNECTION: Couchbase connection string (e.g. "couchbase://localhost")
 - CB_BUCKET: Name of your CouchBase data bucket
 - CB_PRIVATE_RSA: Name of file of private RSA key in PEM format (If this is missing, one should be automatically generated)
 - CB_PORT: API port number for server connection
