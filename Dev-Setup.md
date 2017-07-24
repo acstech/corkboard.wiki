@@ -5,7 +5,7 @@
 - Database: Couchbase 4.6.2 Enterprise Edition
 
 # Couchbase
-CorkBoard uses Couchbase to store data in both development and production stages. The API requires a local Couchbase data bucket to run its test file, but it will clean up all the data it uses. 
+CorkBoard uses the NoSql database Couchbase to store data in both development and production stages. The API requires a local Couchbase data bucket to run its test file, but it will clean up all the data it uses. 
 
 # Environment Variables
 A .env file must include the following environment variables. 
