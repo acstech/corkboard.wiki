@@ -1,4 +1,3 @@
-Welcome to the corkboard wiki!
 
 # API Docs
 
