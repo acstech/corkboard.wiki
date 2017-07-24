@@ -22,7 +22,10 @@ none
 
         price: [string],
 
-        salestatus: [string]
+        salestatus: [string],
+
+        picid[]: [string]
+
         }
 
 
@@ -67,7 +70,9 @@ Code: 200 OK
 
            date: [time.Time],
 
-           salestatus: [string]
+           salestatus: [string],
+
+           picid[]: [string]
            
            },      
     }
@@ -105,7 +110,9 @@ Code: 200 OK
  
      date: [time.Time],
  
-     salestatus: [string] 
+     salestatus: [string],
+
+     picid[]: [string] 
    
      }
 ### Error Response
@@ -144,7 +151,9 @@ Code: 200 OK
  
      date: [time.Time],
  
-     salestatus: [string]
+     salestatus: [string],
+
+     picid[]: [string] 
  
      }
  
@@ -194,7 +203,9 @@ PUT
  
         price: [string],
         
-        salestatus: [string]
+        salestatus: [string],
+
+        picid[]: [string] 
  
     }
  
