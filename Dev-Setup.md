@@ -1,3 +1,4 @@
+Be sure to clone this repository into your preexisting Go Path.
 # Dev Tools
 
 - API Layer Language: Go 1.8.3
