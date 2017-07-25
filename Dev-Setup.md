@@ -6,7 +6,7 @@ Be sure to clone this repository into your preexisting Go Path.
 - Database: Couchbase 4.6.2 Enterprise Edition
 
 # Couchbase
-CorkBoard uses the NoSql database Couchbase to store data in both development and production stages. The API requires a local Couchbase data bucket to run its test file, but it will clean up all the data it uses. 
+CorkBoard uses the NoSql database Couchbase to store data in both development and production stages. The API requires a local Couchbase data bucket to run its test file, but it will clean up all the data it uses. Find information regarding CouchBase setup [here](https://www.couchbase.com/get-started-developing-nosql?utm_source=google&utm_medium=cpc&utm_campaign=391065669&utm_term=install%20couchbase&utm_content=&_bt=200324022956&_bm=e&_bn=g&gclid=CISG0fHQpNUCFYo6gQodMUoCwQ)
 
 # Environment Variables
 A .env file must include the following environment variables. 
