@@ -6,3 +6,5 @@ CorkBoard uses 4 HTTP methods(POST, GET, PUT, & DELETE) to support all of its en
 
 Instructions for setting up the CorkBoard front end website to consume the API are available 
 [here](https://github.com/acstech/corkboard-sample/wiki/Corkboard-Sample).
+
+For prerequisites and and setup information, visit the [Dev Setup page] (https://github.com/acstech/corkboard/wiki/Dev-Setup)
