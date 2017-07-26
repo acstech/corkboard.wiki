@@ -31,10 +31,11 @@ none
 
 ### Success Response
 Code: 201 CREATED
-Data: none (or can we return the new “item” and add it to the list to be rendered here?)
+Data: none
 ### Error Response
 
 Code: 400 BAD REQUEST
+
 Code: 401 Unauthorized
 
  
@@ -78,6 +79,7 @@ Code: 200 OK
     }
 ### Error Response
 Code: 204 NO CONTENT
+
 Code: 400 Bad Request
 
 Code: 401 UNAUTHORIZED 
@@ -119,6 +121,7 @@ Code: 200 OK
 Code: 204 NO CONTENT
 
 Code: 401 UNAUTHORIZED
+
 Code: 400 Bad Request
 
 ### Notes
@@ -159,7 +162,9 @@ Code: 200 OK
  
 ### Error Response
 Code: 204 NO CONTENT
+
 Code: 400 Bad Request
+
 Code: 401 UNAUTHORIZED
 
 ### Notes
@@ -178,7 +183,9 @@ None
 Code: 200 Success
 ### Error Response
 Code: 400 Bad Request
+
 Code: 401 UNAUTHORIZED
+
 Code: 403 FORBIDDEN
 
 ### Notes
